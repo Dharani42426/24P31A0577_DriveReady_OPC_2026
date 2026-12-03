@@ -1,21 +1,51 @@
-# DriveReady OPC 2026
+# Campus Canteen Order Agent
 
-## Project: Campus Canteen Assistant
+This project adapts the supplied bakery-order LangGraph example to a campus canteen.
 
-This project is part of the AI Agents training program.
+## Folder structure
 
-The Campus Canteen Assistant is a sample AI chatbot that answers student questions about food items, prices and canteen timings.
+```text
+Campus_Canteen_Project/
+├── Data/
+│   ├── Data/
+│   │   └── tests.csv
+│   └── orders.csv
+├── __pycache__/          # Python creates cache files when modules are run
+├── app.py
+├── graph.py
+├── requirements.txt
+├── tools.py
+└── README.md
+```
 
-## Training Progress
+## Setup
 
-- Day 1: Introduction to LLMs and system prompts
-- Day 2: Python functions, dictionaries, JSON and Groq API
-- Day 3: LangChain, prompt templates, testing and AI agents
+1. Install Python 3.10 or newer.
+2. Install dependencies: `pip install -r requirements.txt`
+3. Create a `.env` file in the project root with `GROQ_API_KEY=your_groq_api_key`.
+4. Run `python app.py`.
+5. Enter an order containing the customer's name, menu item, quantity, pickup date and pickup time.
+6. The graph pauses and asks the owner to approve (`yes`) or decline (`no`).
 
-## Repository Structure
+## Demo menu
 
-- Day-1: README and Python code
-- Day-2: README and Python code
-- Day-3: README, Python code, tests and agent assignment
+The prices in `tools.py` are sample values in INR. Change them to match your real campus canteen menu before using the demo.
 
-Note: Menu details are sample project data.
+| Item | Demo price |
+|---|---:|
+| Veg meal | Rs. 80 |
+| Masala dosa | Rs. 40 |
+| Idli | Rs. 30 |
+| Samosa | Rs. 20 |
+| Tea | Rs. 10 |
+| Coffee | Rs. 15 |
+
+The order is written to `Data/orders.csv` only after owner approval.
+
+## Important notes
+
+- This is a student demonstration, not a production ordering system.
+- `InMemorySaver` stores graph checkpoints only in memory; restarting the app clears paused conversations.
+- The owner approval happens in the terminal.
+- Do not commit `.env`, API keys, or real customer information to GitHub.
+- The `__pycache__` folder is included as an empty folder placeholder. Python will generate `.pyc` files there when the project runs.
