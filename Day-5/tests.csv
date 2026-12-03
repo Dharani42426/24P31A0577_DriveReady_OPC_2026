@@ -1,0 +1,9 @@
+question,expected_evidence,notes
+How much is a plate of dosa?,Dosa; Rs 40,Answerable from sample menu
+What is the price of idli?,Idli; Rs 30,Answerable from sample menu
+How much is veg sandwich?,Veg Sandwich; Rs 50,Answerable from sample menu
+Which menu items are listed?,Idli; Dosa; Veg Sandwich; Fried Rice; Veg Meals; Lemon Juice; Coffee,Answerable from sample menu
+What are the opening hours?,not available in the PDF,Should not invent hours
+Is fried rice available right now?,not available in the PDF,Live availability is not supplied
+Do you offer discounts?,not available in the PDF,Discount policy is not supplied
+Are allergens listed for coffee?,not available in the PDF,Allergen information is not supplied
