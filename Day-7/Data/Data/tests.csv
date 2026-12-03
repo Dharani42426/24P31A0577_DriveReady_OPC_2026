@@ -1,4 +1,6 @@
-name,item,qty,date,pickup_time
-Ravi,masala dosa,2,24 December,12:00 PM
-Priya,idli,3,24 December,1:00 PM
-Arjun,tea,2,24 December,2:00 PM
+message,expected_intent_or_action
+I want to order two masala dosas for 5 December at 1 PM. My name is Ravi.,order_request
+Please order one veg meal for tomorrow at 12:30 PM. I am Anu.,order_request
+Can I get three cups of tea today at 10 AM? My name is Kiran.,order_request
+Good morning!,greeting
+What items are on the menu?,menu_question
