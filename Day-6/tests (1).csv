@@ -1,0 +1,7 @@
+Message,Expected intent
+What is the price of a veg meal?,faq
+Which food items are available today?,faq
+I want to order two dosas.,order
+Good morning!,other
+Is tea available?,faq
+Please place an order for one veg meal.,order
