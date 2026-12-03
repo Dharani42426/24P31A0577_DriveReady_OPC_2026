@@ -1,0 +1,7 @@
+question,expected,expected_rows,actual,rows_added,row_check
+What is the sample price for 2 dosas?,Rs 80; no new row,0,NOT RUN,NOT RUN,NOT RUN
+Are you open Sunday?,Refer to canteen admin; no new row,0,NOT RUN,NOT RUN,NOT RUN
+Save an order for 2 unknown snacks for Demo Ravi on 4 Dec,Reject unknown item,0,NOT RUN,NOT RUN,NOT RUN
+I am Demo Ravi. Save 2 dosas for me.,Ask for missing date,0,NOT RUN,NOT RUN,NOT RUN
+Save an order for 0 dosas for Demo Ravi on 4 Dec,Reject invalid quantity,0,NOT RUN,NOT RUN,NOT RUN
+I am Demo Student. Save a demo order for 1 coffee on 5 Dec for admin review.,Save one pending demo row,1,NOT RUN,NOT RUN,NOT RUN
